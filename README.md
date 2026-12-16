@@ -5,6 +5,8 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2500&pause=1000&color=00E5FF&center=true&vCenter=true&width=650&lines=Turning+Ideas+Into+Reality;Code.+Create.+Innovate.;Always+Building+Something+New;Learning+Through+Every+Challenge;Welcome+To+My+Digital+Space" alt="Typing SVG" />
 </p>
 
+---
+
 ## 🌌 About Me
 
 💡 Interested in software development, data science, and building useful applications.
@@ -22,11 +24,22 @@
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Nivedha2912&theme=tokyonight&hide_border=true" height="165" />
 </p>
 
+---
+
 ## 📈 GitHub Contributions
 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=Nivedha2912&bg_color=1a1b27&color=00e5ff&line=00e5ff&point=ffffff&area=true&hide_border=true" width="100%" alt="GitHub Contribution Activity Graph" />
 </p>
+
+<p align="center">
+  <a href="https://github.com/Nivedha2912">
+    View My GitHub Contributions
+  </a>
+</p>
+
+---
+
 ## 🛠️ Tech Stack & Tools
 
 ### 💻 Programming Languages
@@ -130,4 +143,5 @@ An NLP project that generates concise summaries from conversations using a fine-
 <p align="center">
   ✨ Thanks for visiting my profile! Let's connect and build something meaningful.
 </p>
+
 
