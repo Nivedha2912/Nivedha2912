@@ -25,10 +25,8 @@
 ## 📈 GitHub Contributions
 
 <p align="center">
-  <img src="https://ghchart.rshah.org/00E5FF/Nivedha2912" alt="Nivedha's GitHub Contribution Graph" width="100%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Nivedha2912&bg_color=1a1b27&color=00e5ff&line=00e5ff&point=ffffff&area=true&hide_border=true" width="100%" alt="GitHub Contribution Activity Graph" />
 </p>
----
-
 ## 🛠️ Tech Stack & Tools
 
 ### 💻 Programming Languages
