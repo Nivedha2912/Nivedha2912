@@ -2,10 +2,8 @@
 
 ### AI & Data Science Student | Aspiring AI/ML Engineer | Full-Stack Developer
 
-💡 Passionate about building intelligent applications, exploring machine learning, and solving real-world problems through technology.
-
 \<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Artificial+Intelligence+%26+Data+Science;Exploring+Machine+Learning;Building+Full-Stack+Applications;Turning+Ideas+Into+Code](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=22\&duration=3000\&pause=1000\&color=00D9FF\&center=true\&vCenter=true\&width=650\&lines=Artificial+Intelligence+%26+Data+Science;Exploring+Machine+Learning;Building+Full-Stack+Applications;Turning+Ideas+Into+Code)" alt="Typing SVG" />
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Artificial+Intelligence+%26+Data+Science;Exploring+Machine+Learning;Building+Full-Stack+Applications;Turning+Ideas+Into+Code](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=22\&duration=3000\&pause=1000\&color=00D9FF\&center=true\&vCenter=true\&width=650\&lines=Artificial+Intelligence+%26+Data+Science;Exploring+Machine+Learning;Building+Full-Stack+Applications;Turning+Ideas+Into+Code)" />
 \</p>
 
 ---
@@ -28,7 +26,8 @@
 ### 💻 Programming Languages
 
 \<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,java,sql,js](https://skillicons.dev/icons?i=python,java,sql,js)" />
+&#x20; \<img src="[https://skillicons.dev/icons?i=python,java,js](https://skillicons.dev/icons?i=python,java,js)" />
+&#x20; \<img src="[https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge\&logo=postgresql\&logoColor=white)" />
 \</p>
 
 ### 🌐 Web Development
@@ -58,7 +57,7 @@
 
 ## 🌟 Featured Projects
 
-### 1. 💬 Dialogue Text Summarization Using Fine-Tuned T5
+### 💬 1. Dialogue Text Summarization Using Fine-Tuned T5
 
 **Tech Stack:** Python | Hugging Face Transformers | T5 | PyTorch | Gradio
 
@@ -68,9 +67,9 @@
 - Evaluated summarization performance using ROUGE metrics.
 - Developed an interactive Gradio interface for generating conversation summaries.
 
-🔗 [View Project on GitHub](https://github.com/Nivedha2912/Dialogue-summarization-t5)
+🔗 [View Project](https://github.com/Nivedha2912/Dialogue-summarization-t5)
 
-### 2. 👩‍💼 Employee Management System
+### 👩‍💼 2. Employee Management System
 
 **Tech Stack:** React | C# | ASP.NET Core Web API | PostgreSQL | Python | FastAPI
 
@@ -80,9 +79,9 @@
 - Used PostgreSQL for persistent data storage.
 - Built a separate Python FastAPI service for employee analytics.
 
-🔗 [Explore My GitHub Repositories](https://github.com/Nivedha2912)
+🔗 [Explore My Repositories](https://github.com/Nivedha2912)
 
-### 3. 🤝 Job Referral Platform
+### 🤝 3. Job Referral Platform
 
 **Tech Stack:** MongoDB | Express.js | React.js | Node.js
 
@@ -106,8 +105,8 @@
 ## 📊 GitHub Statistics
 
 \<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=Nivedha2912&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=Nivedha2912\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="165" />
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Nivedha2912&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Nivedha2912\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165" />
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=Nivedha2912&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=Nivedha2912\&show_icons=true\&theme=tokyonight\&hide_border=true)" />
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Nivedha2912&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Nivedha2912\&layout=compact\&theme=tokyonight\&hide_border=true)" />
 \</p>
 
 \<p align="center">
@@ -123,9 +122,10 @@
 ---
 
 \<p align="center">
-&#x20; \<i>✨ Learning continuously. Building consistently. Growing through code. ✨\</i>
+&#x20; ✨ Learning continuously. Building consistently. Growing through code. ✨
 \</p>
 
 \<p align="center">
 &#x20; \<img src="[https://komarev.com/ghpvc/?username=Nivedha2912&label=Profile%20Views&color=blueviolet&style=flat](https://komarev.com/ghpvc/?username=Nivedha2912\&label=Profile%20Views\&color=blueviolet\&style=flat)" />
 \</p>
+
