@@ -2,18 +2,31 @@
 # 👋 Hi, I'm Nivedha B
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=650&lines=AI+%26+Data+Science+Student;Python+%7C+Java+%7C+SQL;Building+Ideas+Into+Applications;Turning+Ideas+Into+Reality" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2500&pause=1000&color=00E5FF&center=true&vCenter=true&width=650&lines=Turning+Ideas+Into+Reality;Code.+Create.+Innovate.;Always+Building+Something+New;Learning+Through+Every+Challenge;Welcome+To+My+Digital+Space" alt="Typing SVG" />
 </p>
 
 ## 🌌 About Me
-
-🎓 B.Tech Artificial Intelligence and Data Science student.
 
 💡 Interested in software development, data science, and building useful applications.
 
 🧠 I enjoy solving problems, exploring new technologies, and creating practical projects.
 
 🚀 Passionate about turning ideas into real-world solutions through code.
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Nivedha2912&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="165" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Nivedha2912&theme=tokyonight&hide_border=true" height="165" />
+</p>
+
+## 📈 GitHub Contributions
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Nivedha2912&theme=tokyo-night&hide_border=true&area=true" width="100%" />
+</p>
 
 ---
 
