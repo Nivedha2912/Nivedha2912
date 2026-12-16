@@ -25,9 +25,8 @@
 ## 📈 GitHub Contributions
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Nivedha2912&theme=tokyo-night&hide_border=true&area=true" width="100%" />
+  <img src="https://ghchart.rshah.org/00E5FF/Nivedha2912" alt="Nivedha's GitHub Contribution Graph" width="100%" />
 </p>
-
 ---
 
 ## 🛠️ Tech Stack & Tools
