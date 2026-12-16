@@ -26,20 +26,6 @@
 
 ---
 
-## 📈 GitHub Contributions
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Nivedha2912&bg_color=1a1b27&color=00e5ff&line=00e5ff&point=ffffff&area=true&hide_border=true" width="100%" alt="GitHub Contribution Activity Graph" />
-</p>
-
-<p align="center">
-  <a href="https://github.com/Nivedha2912">
-    View My GitHub Contributions
-  </a>
-</p>
-
----
-
 ## 🛠️ Tech Stack & Tools
 
 ### 💻 Programming Languages
