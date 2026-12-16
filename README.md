@@ -1,10 +1,8 @@
 # 👋 Hi, I'm Nivedha B!
 
-### AI & Data Science Student | Aspiring AI/ML Engineer | Full-Stack Developer
+### 💻 AI & Data Science Student | Aspiring AI/ML Engineer
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Artificial+Intelligence+%26+Data+Science;Exploring+Machine+Learning;Building+Full-Stack+Applications;Turning+Ideas+Into+Code](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=22\&duration=3000\&pause=1000\&color=00D9FF\&center=true\&vCenter=true\&width=650\&lines=Artificial+Intelligence+%26+Data+Science;Exploring+Machine+Learning;Building+Full-Stack+Applications;Turning+Ideas+Into+Code)" />
-\</p>
+> Exploring AI, building applications and turning ideas into solutions.
 
 ---
 
@@ -12,83 +10,81 @@
 
 - 🎓 B.Tech Artificial Intelligence and Data Science student.
 - 🤖 Interested in Artificial Intelligence, Machine Learning and NLP.
-- 🧠 Built a dialogue summarization system using a fine-tuned T5 Transformer.
-- 💻 Exploring full-stack development and backend engineering.
+- 🧠 Developed a Dialogue Summarization project using Fine-Tuned T5.
+- 💻 Exploring Full-Stack Development.
 - 🌱 Currently learning Deep Learning, MLOps and System Design.
-- 👯 Interested in collaborating on AI, NLP and Data Science projects.
-- 💬 Ask me about Python, Java, SQL and Data Structures.
-- ⚡ I enjoy breaking complex problems into simple solutions.
+- 👯 Open to collaborating on AI and Data Science projects.
+- 💬 Ask me about Python, Java, SQL and DSA.
 
 ---
 
 ## 🛠️ Tech Stack
 
-### 💻 Programming Languages
+**Programming Languages**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,java,js](https://skillicons.dev/icons?i=python,java,js)" />
-&#x20; \<img src="[https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge\&logo=postgresql\&logoColor=white)" />
-\</p>
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
 
-### 🌐 Web Development
+**Web Development**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,react,nodejs,express,mongodb,spring](https://skillicons.dev/icons?i=html,css,react,nodejs,express,mongodb,spring)" />
-\</p>
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 
-### 🤖 AI & Machine Learning
+**AI & Machine Learning**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=pytorch](https://skillicons.dev/icons?i=pytorch)" />
-&#x20; \<img src="[https://img.shields.io/badge/Hugging%20Face-Transformers-yellow?style=for-the-badge&logo=huggingface&logoColor=black](https://img.shields.io/badge/Hugging%20Face-Transformers-yellow?style=for-the-badge\&logo=huggingface\&logoColor=black)" />
-&#x20; \<img src="[https://img.shields.io/badge/NLP-Natural%20Language%20Processing-8A2BE2?style=for-the-badge](https://img.shields.io/badge/NLP-Natural%20Language%20Processing-8A2BE2?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Gradio-UI-orange?style=for-the-badge](https://img.shields.io/badge/Gradio-UI-orange?style=for-the-badge)" />
-\</p>
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![Gradio](https://img.shields.io/badge/Gradio-F97316?style=for-the-badge&logo=gradio&logoColor=white)
 
-### 🔧 Tools & Platforms
+**Tools**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,visualstudio,postgresql](https://skillicons.dev/icons?i=git,github,vscode,visualstudio,postgresql)" />
-&#x20; \<img src="[https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black](https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge\&logo=googlecolab\&logoColor=black)" />
-&#x20; \<img src="[https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge\&logo=jupyter\&logoColor=white)" />
-\</p>
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 
 ---
 
 ## 🌟 Featured Projects
 
-### 💬 1. Dialogue Text Summarization Using Fine-Tuned T5
+### 💬 Dialogue Text Summarization Using Fine-Tuned T5
 
-**Tech Stack:** Python | Hugging Face Transformers | T5 | PyTorch | Gradio
+**Python | Hugging Face | T5 | PyTorch | Gradio**
 
-- Fine-tuned a pretrained T5-small Transformer on the SamSum dialogue dataset.
-- Built a text preprocessing and tokenization pipeline.
-- Trained the model using Hugging Face Seq2SeqTrainer.
-- Evaluated summarization performance using ROUGE metrics.
-- Developed an interactive Gradio interface for generating conversation summaries.
+- Fine-tuned T5-small on the SamSum dialogue dataset.
+- Developed preprocessing and tokenization pipelines.
+- Trained using Hugging Face Seq2SeqTrainer.
+- Evaluated model performance using ROUGE metrics.
+- Created an interactive Gradio summarization interface.
 
-🔗 [View Project](https://github.com/Nivedha2912/Dialogue-summarization-t5)
+[![View Project](https://img.shields.io/badge/View_Project-GitHub-black?style=for-the-badge&logo=github)](https://github.com/Nivedha2912/Dialogue-summarization-t5)
 
-### 👩‍💼 2. Employee Management System
+### 👩‍💼 Employee Management System
 
-**Tech Stack:** React | C# | ASP.NET Core Web API | PostgreSQL | Python | FastAPI
+**React | C# | ASP.NET Core | PostgreSQL | Python | FastAPI**
 
-- Developed a full-stack employee management application.
-- Implemented employee and department CRUD operations.
-- Integrated REST APIs with a React frontend.
-- Used PostgreSQL for persistent data storage.
-- Built a separate Python FastAPI service for employee analytics.
+- Developed employee and department CRUD operations.
+- Integrated REST APIs with React.
+- Used PostgreSQL for database management.
+- Built a separate FastAPI analytics service.
 
-🔗 [Explore My Repositories](https://github.com/Nivedha2912)
+[![GitHub](https://img.shields.io/badge/Explore_Repositories-GitHub-black?style=for-the-badge&logo=github)](https://github.com/Nivedha2912)
 
-### 🤝 3. Job Referral Platform
+### 🤝 Job Referral Platform
 
-**Tech Stack:** MongoDB | Express.js | React.js | Node.js
+**MongoDB | Express.js | React.js | Node.js**
 
-- Working on a job referral platform using the MERN stack.
-- Focusing on real-time referral tracking and a recruiter dashboard.
+- Developing a MERN stack job referral platform.
+- Working on real-time referral tracking.
+- Building a recruiter dashboard.
 
-🔗 [Explore My GitHub](https://github.com/Nivedha2912)
+[![GitHub](https://img.shields.io/badge/Explore_My_GitHub-black?style=for-the-badge&logo=github)](https://github.com/Nivedha2912)
 
 ---
 
@@ -104,28 +100,23 @@
 
 ## 📊 GitHub Statistics
 
-\<p align="center">
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=Nivedha2912&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=Nivedha2912\&show_icons=true\&theme=tokyonight\&hide_border=true)" />
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Nivedha2912&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Nivedha2912\&layout=compact\&theme=tokyonight\&hide_border=true)" />
-\</p>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Nivedha2912&show_icons=true&theme=tokyonight&hide_border=true)
 
-\<p align="center">
-&#x20; \<img src="[https://streak-stats.demolab.com?user=Nivedha2912&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Nivedha2912\&theme=tokyonight\&hide_border=true)" />
-\</p>
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Nivedha2912&layout=compact&theme=tokyonight&hide_border=true)
 
 ---
 
 ## 🌐 Connect With Me
 
-\<p align="center">   \<a href="[https://github.com/Nivedha2912](https://github.com/Nivedha2912)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://linkedin.com/in/nivedhababu29](https://linkedin.com/in/nivedhababu29)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="mailto\:nivedha142009\@gmail.com">     \<img src="[https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a>   \<a href="[https://leetcode.com/u/Nivedhababu](https://leetcode.com/u/Nivedhababu)">     \<img src="[https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)" />   \</a> \</p>
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Nivedha2912)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/nivedhababu29)
+[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nivedha142009@gmail.com)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Nivedhababu)
 
 ---
 
-\<p align="center">
-&#x20; ✨ Learning continuously. Building consistently. Growing through code. ✨
-\</p>
+<p align="center">
+  ✨ Learning continuously. Building consistently. Growing through code. ✨
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=Nivedha2912&label=Profile%20Views&color=blueviolet&style=flat](https://komarev.com/ghpvc/?username=Nivedha2912\&label=Profile%20Views\&color=blueviolet\&style=flat)" />
-\</p>
-
+![Profile Views](https://komarev.com/ghpvc/?username=Nivedha2912&label=Profile%20Views&color=blueviolet&style=flat)
